@@ -3,6 +3,14 @@
 
 ### Check back soon, just getting everything up and running! 
 
-Markdown cheatsheet
+If you need some help using Markdown, check out this [Markdown Cheatsheet](https://minesgem.github.io/markdown/). And then get started! 
 
+
+## Current Students and GEM Lab Employees
+
+### Onboarding Document
+
+### Standard Operating Procedures
+
+### Coming Soon
 
