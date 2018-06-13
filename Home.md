@@ -10,7 +10,7 @@ If you need some help using Markdown, check out this [Markdown Cheatsheet](https
 
 ### Onboarding Document
 
-### Standard Operating Procedures
+### [Standard Operating Procedures](https://github.com/MinesGEM/MinesGEM.github.io/wiki/Standard-Operating-Procedures)
 
 ### Coming Soon
 
