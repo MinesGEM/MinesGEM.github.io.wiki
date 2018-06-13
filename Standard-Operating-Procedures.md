@@ -3,19 +3,19 @@ This will have links to SOPs for instruments in the lab. Read these if you don't
 
 ## Major Equipment
 
-### Autoclaves
+### [Autoclaves](https://github.com/MinesGEM/MinesGEM.github.io/wiki/Autoclave-Operation)
 
-### Floor Centrifuge
+### [Floor Centrifuge](https://github.com/MinesGEM/MinesGEM.github.io/wiki/Floor-Centrifuge-Operation)
 
-### Tabletop Centrifuges
+### [Tabletop Centrifuges](https://github.com/MinesGEM/MinesGEM.github.io/wiki/Tabletop-Centrifuge-Operation)
 
-### Biosafety Hood
+### [Biosafety Hood](https://github.com/MinesGEM/MinesGEM.github.io/wiki/Biosafety-Hood)
 
-### PCR Hood
+### [PCR Hood](https://github.com/MinesGEM/MinesGEM.github.io/wiki/PCR-Hood-Operation)
 
 ## Small/Minor Instrumentation
 
-### Pipettes
+### [Pipettors](https://github.com/MinesGEM/MinesGEM.github.io/wiki/Pipettor-Use-and-Calibration)
 
 ## Common Workflows
 
