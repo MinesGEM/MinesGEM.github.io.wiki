@@ -13,4 +13,5 @@ Building out some useful items for the lab
 
 [R For Data Science](http://r4ds.had.co.nz/)
 
+[Writing a Cover Letter](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006132)
 
