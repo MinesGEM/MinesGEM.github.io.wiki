@@ -13,5 +13,7 @@ Building out some useful items for the lab
 
 [R For Data Science](http://r4ds.had.co.nz/)
 
+[Making Maps in R](https://www.molecularecologist.com/2016/07/making-maps-in-r-volume-2-ggplots/)
+
 [Writing a Cover Letter](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006132)
 
