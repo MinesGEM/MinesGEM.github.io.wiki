@@ -12,5 +12,5 @@ Something wrong with a page? Find something that is lacking an SOP that you can 
 
 ### [Standard Operating Procedures](https://github.com/MinesGEM/MinesGEM.github.io/wiki/Standard-Operating-Procedures)
 
-### Coming Soon
+### [Useful Links](https://github.com/MinesGEM/MinesGEM.github.io/wiki/Useful-Things)
 
