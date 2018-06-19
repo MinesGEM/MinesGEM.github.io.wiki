@@ -24,12 +24,12 @@ We uUse the one of the following kits for good yields from environmental samples
 _Tip 1: If dealing with low biomass systems, one can perform the final DNA eluting step into DNA LoBind Tubes._
 
 
-	Extract environmental sample using your desired kit. 
-	If dealing with soil samples, organics such as humics may interfere with PCR. Use the ZymoBiomics miniprep kit (D4300) that has an extra cleanup step.
-	Post-extraction, quantify sample using the QuBit broad range (BR) or high sensitivity (HS) assay – most biofilm or soil samples will use the BR assay, while low biomass (treated water, rock, etc.) should use the HS assay.
-	Record values into your lab notebook
-	Get a copy of the 16S sequencing excel notebook (16S_Sequencing.xlsx), and enter values into the “DNA_Conc.” Sheet. For each sequencing run, share this excel notebook and make sure everyone has recorded their data before proceeding.
-	Determine if a dilution is needed prior to PCR. Generally, we try to avoid using more than 10 ng DNA as input to 16S/18S PCR.   
+1. Extract environmental sample using your desired kit. 
+1. If dealing with soil samples, organics such as humics may interfere with PCR. Use the ZymoBiomics miniprep kit (D4300) that has an extra cleanup step.
+1. Post-extraction, quantify sample using the QuBit broad range (BR) or high sensitivity (HS) assay – most biofilm or soil samples will use the BR assay, while low biomass (treated water, rock, etc.) should use the HS assay.
+1. Record values into your lab notebook
+1. Get a copy of the 16S sequencing excel notebook (16S_Sequencing.xlsx), and enter values into the “DNA_Conc.” Sheet. For each sequencing run, share this excel notebook and make sure everyone has recorded their data before proceeding.
+1. Determine if a dilution is needed prior to PCR. Generally, we try to avoid using more than 10 ng DNA as input to 16S/18S PCR.   
 
 _Tip 1: If dealing with low biomass systems, one can perform the final DNA eluting step into DNA LoBind Tubes._
 _ Tip 2: If dealing with soil samples, organics such as humics may interfere with PCR. Use the ZymoBiomics miniprep kit (D4300) that has an extra cleanup step. _
@@ -37,43 +37,45 @@ _ Follow the Qubit instructions below to quantify the concentration of DNA in ea
 
 
 
-PCR Polymerase Chain Reaction Amplification
+## PCR Polymerase Chain Reaction Amplification
 When doing PCR amplification, one can put anywhere from 1-6 µL of template DNA into each PCR reaction.  It is desired to have 1 ng of template DNA total in each reaction i.e. 1 ng DNA/final reaction volume.  2 µL is usually a good rule of thumb, but with very high or low biomass samples other steps must be taken.  For very high DNA concentrations, it is recommended that one dilutes the samples before amplification.  Performing a 1:10 dilution usually is good enough.  The goal is to dilute the extracted DNA stock sample concentration to just under 20 ng/uL, then use the diluted solution as template for PCR amplification.  The dilution should be in another tube, do not dilute your stock extracted DNA sample directly.  The volume amounts below are for a reaction volume of 25 µL per sample.  
 
-Tip: A general tip whenWhen using the multichannel pipettor, ensure that all tips are firmly seated either by using is to use one'syour fingers to push the tips fully, or making sure you evenly seat the tips while in the box. This will onto the pipette to ensure accurate pipetting.  
+_Tip: A general tip whenWhen using the multichannel pipettor, ensure that all tips are firmly seated either by using is to use one'syour fingers to push the tips fully, or making sure you evenly seat the tips while in the box. This will onto the pipette to ensure accurate pipetting.  _
 
 
-	Start the UV timer on the PCR hood. 
-	Turn a thermocycler on, and select the program closest to “Parada 30 cycle” 
-	Check that the program is as follows: 
+Start the UV timer on the PCR hood. 
+Turn a thermocycler on, and select the program closest to “Parada 30 cycle” 
+Check that the program is as follows: 
 	 
-	If the program is wrong, change it back to the above temperatures and times. 
-	Press “run,” after a 5 minute preheat period the thermocycler will beep. Press “Unpause” to hold at that temperature.  
-	Open 16S_Sequencing.xlsx workbook and go to the PCR_Initial_Amplification sheet
-	Enter the samples names into the plate map in the desired orientation.  Make sure your orientation makes sense, because it will be like this for the rest of the run.
-	Don’t forget to include a PCR negative and positive control.  Including triplicate samples of a Mock culture as the positive controls is a good idea.  
-	Get the required amount of 5 Prime Hot MasterMix from the “PCR Mastermix” box located on the top shelf of freezer 4. 
-	Each tube contains 1 mL of MasterMix
-	Fill out the checkout sheet on the front of the freezer.  
-	Get aliquots of 20 µM of both the forward and reverse primers out of the freezers.  
-	The stock concentrations of the primers are 100 µM concentrations, do not use directly from the stock primer solutions. Please make aliquots and dilute them to the working concentration of 20 µM.  
-	Once the UV timer is done, take the required reagents and DNA solutions into the PCR hood.
-	In a sterile centrifuge tube or falcon tube (depending on your number of samples) add the specified volumes from the spreadsheet of Water + 5 Prime Hot + 515Y-M13 primer + 926R primer.  In that order.
-	Vortex to mix the solution.  
-	Aliquot 23 µL of the combined solution into each utilized well on the plate.
-	Tip: use the auto pipette
-	Pipette 2 µL of DNA into each corresponding well based on the designed plate map.  
-	Pipette up and down 10 times to facilitate mixing.
-	Cover the plate with the clear plastic covers. 
-	Use the Aluminum covers for storage and the clear covers for PCR.  The aluminum covers have caused problems in the past with evaporation and bad seals. 
-	Use the roller and press down firmly,  Use the white plastic blade to seal round the edge of the plate and between wells.  
-	Take the sealed plate to the thermocycler and press it down firmly into the metal holder. 
-	Closed the lid, and tighten heat plate by turning the wheel on top of the lid.
-	Tighten until firm resistance on the wheel is felt.
-	Press “Start” or “Unpause” based on the model of thermocycler to begin the process.
-	The run will take approximately 2.5 hours, and after finishing place the samples into the 4℃ fridge until bead cleanup #1.  
-	It is ok to store DNA samples at 4℃ for up to 2 weeks if the samples are to be used often.  Otherwise the samples should be stored at -20℃.
-	The idea is to mitigate the number of freeze/thaw cycles that the samples go through.  
+1. If the program is wrong, change it back to the above temperatures and times. 
+1. Press “run,” after a 5 minute preheat period the thermocycler will beep. Press “Unpause” to hold at that temperature.  
+1. Open 16S_Sequencing.xlsx workbook and go to the PCR_Initial_Amplification sheet
+1. Enter the samples names into the plate map in the desired orientation.  Make sure your orientation makes sense, because it will be like this for the rest of the run.
+1. Don’t forget to include a PCR negative and positive control.  Including triplicate samples of a Mock culture as the positive controls is a good idea.  
+1. Get the required amount of 5 Prime Hot MasterMix from the “PCR Mastermix” box located on the top shelf of freezer 4. 
+	* Each tube contains 1 mL of MasterMix
+	* Fill out the checkout sheet on the front of the freezer.  
+	* Get aliquots of 20 µM of both the forward and reverse primers out of the freezers.  
+	* The stock concentrations of the primers are 100 µM concentrations, do not use directly from the stock primer solutions. Please make aliquots and dilute them to the working concentration of 20 µM.  
+1. Once the UV timer is done, take the required reagents and DNA solutions into the PCR hood.
+1. In a sterile centrifuge tube or falcon tube (depending on your number of samples) add the specified volumes from the spreadsheet of Water + 5 Prime Hot + 515Y-M13 primer + 926R primer.  In that order.
+1. Vortex to mix the solution.  
+1. Aliquot 23 µL of the combined solution into each utilized well on the plate.
+1. Tip: use the auto pipette
+1. Pipette 2 µL of DNA into each corresponding well based on the designed plate map.  
+1. Pipette up and down 10 times to facilitate mixing.
+1. Cover the plate with the clear plastic covers. 
+1. Use the Aluminum covers for storage and the clear covers for PCR.  The aluminum covers have caused problems in the past with evaporation and bad seals. 
+1. Use the roller and press down firmly,  Use the white plastic blade to seal round the edge of the plate and between wells.  
+1. Take the sealed plate to the thermocycler and press it down firmly into the metal holder. 
+1. Closed the lid, and tighten heat plate by turning the wheel on top of the lid.
+1. Tighten until firm resistance on the wheel is felt.
+1. Press “Start” or “Unpause” based on the model of thermocycler to begin the process.
+1. The run will take approximately 2.5 hours, and after finishing place the samples into the 4℃ fridge until bead cleanup #1.  
+
+It is ok to store DNA samples at 4℃ for up to 2 weeks if the samples are to be used often.  Otherwise the samples should be stored at -20℃.
+
+The idea is to mitigate the number of freeze/thaw cycles that the samples go through.  
 
 Tip: This protocol can be performed as a 50 µL reactions, where each reagent volume and DNA template volume is doubled.  This results in more total amplicons later on in the process.  This is beneficial when dealing with samples that are not amplifying well in the PCR reactions, and trying to offset low DNA recovery after bead cleanup.
 
