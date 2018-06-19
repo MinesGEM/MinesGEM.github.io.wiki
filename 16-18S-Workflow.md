@@ -165,10 +165,10 @@ PCR Barcoding
 
 Tip: This protocol can be performed as 2x 50 µL reactions, where each sample is ran as a duplicate.  This results in more total barcoded amplicons later on in the process.  This is beneficial when dealing with samples that did not amplify well in the first PCR reactions, and trying to offset low DNA recovery after bead cleanup.  
 
-KAPA Bead Clean-up #2
+## KAPA Bead Clean-up #2
 The same protocol used for the first KAPA bead cleanup is repeated here.  If two 50 µL barcoding reactions were conducted, adjust the volumes to match a 100 µL clean up: 80 µL bead solution.  Add the 80 µL bead solution to 50 µL of barcoded amplicon on one plate.  Then, using the multichannel pipette, pipette the other 50 µL of barcoded amplicon from the second plate into the corresponding locations on the first plate and pipette mix 10 times.  One can then proceed with the KAPA bead clean protocol as before.  
 
-Qubit Quantification
+## Qubit Quantification
 Use the High sensitivity Qubit kit for this analysis.  The Qubit Buffer and Qubit Standards are in the fridge next to the glassware cabinet.  The Qubit Reagent is in a small labeled box in the drawer right under the PCR hood.  Always store the Qubit Reagent in the dark, because it is light sensitive.  The PCR tubes are located in the PCR hood.  The official Qubit protocol starts on page 3 of the Qubit protocol pdf. 
 
 	Set up and label, on the top, the required number of tubes.  Include 2 for standards
@@ -199,7 +199,7 @@ Qubit Reagent = 52 µL => (number of samples) µL
 	Repeat for each sample.
 	Enter the values into the Normalization_workbook.xlsx on the sheet that corresponds to the plate number of barcodes used.  Also, enter the sample values into the cells that correspond to the well number on the plate.  
 
-Hand Normalization
+## Hand Normalization
 After all samples that will be submitted for sequencing are quantified with known concentrations in the spreadsheet, the next step is hand normalization.  The samples are dependent on one another as you will see in the spreadsheet, with the target mass concentrations in grey. All fields in green should not be altered, and fields in grey can be changed.
 	Two people should collect two sets of pipette tips. Assign one person to use the normalization spreadsheet and set volumes on the pipettes. Assign the other person to pipette each sample into the pool.
 	Obtain a few 2 ml sterile microcentrifuge tubes. 
@@ -208,7 +208,7 @@ After all samples that will be submitted for sequencing are quantified with know
 	Continue until each plate prepped for sequencing has been pooled into the sterile centrifuge tube.
 	If more than 2mL of sample will be pooled, go ahead and use multiple centrifuge tubes. The next step will mix all samples into one concentration pool for submission
 
-Amicon DNA Concentration
+## Amicon DNA Concentration
 One should always use sterile centrifuge tubes for the collection of the concentrated DNA.  
 
 	Obtain two Amicon µltra-0.5 30K Centrifugal Filter Devices. 
@@ -230,32 +230,32 @@ One should always use sterile centrifuge tubes for the collection of the concent
 	The sample is ready for submission.  The final DNA concentration must be at least X ng/µL.
 	One can remove half of the sample, and store in the -80℃ freezer as an archive.  
 
-Requesting of PO, and Processing with Duke
+## Requesting of PO, and Processing with Duke
 
 Our current SOP is to sequence samples at the Duke Center for Genomic and Computational Biology (GCB). Before shipping your sample, you need to request a quote, and have it fully processed in the Mines purchasing system. Duke will not proceed with a sample until this is done.
 
-	Log into DUGSIM to create a quote- https://dugsim.net/
-	From the main screen, select “estimate cost” (https://dugsim.net/estimate_cost)
-	Choose your lab (It should automatically come up)
-	Choose your platform. For amplicon, you should choose the Illumina MiSeq (Illumina MiSeq libraries and/or sequencing)
-	Choose your library pool or product- for this protocol, “DNA-Seq (~500bp insert)” should be selected from the menu. Enter a quantity of one.
-	Choose your sequencing product- for this protocol, “MiSeq v2 250bp PE” should be selected. Enter a quantity of one
-	Click estimate cost. A quote will appear below. Scroll to the bottom of the page (“Estimate quote”), and fill out a label for the quote. Use an informative title- “AMP_01012018” would work if you were requesting the quote for an amplicon run on the 1st of January, 2018 for example.
-	Click “Request Quote”.
-	You should receive a PDF quote from Duke in 24 hours/one business day. 
-	Submit this quote to Mines for a purchase order (PO)
-	Wait
-	Once a PO is issued from Mines, log back into DUGSIM using the hyperlink given to you in the quote e-mail.
-	Advance the quote to an order- this will require you to enter the PO as a payment channel as instructed on the page. There should be a form for special instructions/requests. I usually put this in- “The library is a pooled amplicon- DO NOT SHEAR. Instead proceed with library preparation. After the library is prepared, please send the bioanalyzer trace before proceeding with sequencing. Thank you”. This gives us one last step before sequencing to make sure everything is OK.
-	Continue with instructions on the page to advance the order, and once all items are filled in, click “place order”.
-	Enter sample information in as instructed. The sample will need a name, library type (amplicon), volume, and concentration. Use the QuBit BR information obtained on the pool above for this.
-	Proceed with shipment.
+1. Log into DUGSIM to create a quote- https://dugsim.net/
+1. From the main screen, select “estimate cost” (https://dugsim.net/estimate_cost)
+1. Choose your lab (It should automatically come up)
+1. Choose your platform. For amplicon, you should choose the Illumina MiSeq (Illumina MiSeq libraries and/or sequencing)
+1. Choose your library pool or product- for this protocol, “DNA-Seq (~500bp insert)” should be selected from the menu. Enter a quantity of one.
+1. Choose your sequencing product- for this protocol, “MiSeq v2 250bp PE” should be selected. Enter a quantity of one
+1. Click estimate cost. A quote will appear below. Scroll to the bottom of the page (“Estimate quote”), and fill out a label for the quote. Use an informative title- “AMP_01012018” would work if you were requesting the quote for an amplicon run on the 1st of January, 2018 for example.
+1. Click “Request Quote”.
+1. You should receive a PDF quote from Duke in 24 hours/one business day. 
+1. Submit this quote to Mines for a purchase order (PO)
+1. Wait
+1. Once a PO is issued from Mines, log back into DUGSIM using the hyperlink given to you in the quote e-mail.
+1. Advance the quote to an order- this will require you to enter the PO as a payment channel as instructed on the page. There should be a form for special instructions/requests. I usually put this in- “The library is a pooled amplicon- DO NOT SHEAR. Instead proceed with library preparation. After the library is prepared, please send the bioanalyzer trace before proceeding with sequencing. Thank you”. This gives us one last step before sequencing to make sure everything is OK.
+1. Continue with instructions on the page to advance the order, and once all items are filled in, click “place order”.
+1. Enter sample information in as instructed. The sample will need a name, library type (amplicon), volume, and concentration. Use the QuBit BR information obtained on the pool above for this.
+1. Proceed with shipment.
 
-Shipping
-	Find a box and Styrofoam cooler that have shipped dry ice in the past. 
-	Ensure your concentrated DNA is in a low-binding centrifuge tube. The tube needs to be properly labeled according to Duke’s instructions provided on their submission sheet. Use a sample label that will be a strip along the tube, and a circle on the top lid. 
-	Once properly labeled, cover the tube in parafilm to ensure the lid does not pop off with pressure changes from shipping. 
-	Place the tube in an empty pipette tip box surrounded by kimwipes. Place this box in the cooler and ensure it is surrounded by dry ice. 
-	It is suggested to not ship past Thursday afternoon on the week to ensure the package is not left sitting somewhere on the weekend. Send it with standard overnight shipping.
-	To ship the box you need to take it to the FedEx Ship Center in Arvada off Marshall: 6531 W 56th Ave, Arvada, CO 80002
+## Shipping
+1. Find a box and Styrofoam cooler that have shipped dry ice in the past. 
+1. Ensure your concentrated DNA is in a low-binding centrifuge tube. The tube needs to be properly labeled according to Duke’s instructions provided on their submission sheet. Use a sample label that will be a strip along the tube, and a circle on the top lid. 
+1. Once properly labeled, cover the tube in parafilm to ensure the lid does not pop off with pressure changes from shipping. 
+1. Place the tube in an empty pipette tip box surrounded by kimwipes. Place this box in the cooler and ensure it is surrounded by dry ice. 
+1. It is suggested to not ship past Thursday afternoon on the week to ensure the package is not left sitting somewhere on the weekend. Send it with standard overnight shipping.
+1. To ship the box you need to take it to the FedEx Ship Center in Arvada off Marshall: 6531 W 56th Ave, Arvada, CO 80002
 
